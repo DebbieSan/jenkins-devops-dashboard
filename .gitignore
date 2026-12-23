@@ -1,0 +1,24 @@
+# Environment variables
+.env
+.env.*
+
+# Jenkins local data
+jenkins_home/
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
